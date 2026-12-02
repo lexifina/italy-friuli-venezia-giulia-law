@@ -1,0 +1,21 @@
+{
+ "corpus": "it/friuli-venezia-giulia/acts",
+ "path": "italy/friuli-venezia-giulia/acts",
+ "acts": 1312,
+ "future_branch": "futuro",
+ "publisher": "Consiglio regionale del Friuli Venezia Giulia, LEXVIEW (banca dati delle leggi regionali)",
+ "name": "Friuli-Venezia Giulia",
+ "code": "IT-36",
+ "language": "it",
+ "coverage": "1312 acts, 1312 dated versions from 2026-11-02 to 2026-11-02; current text only, as the publisher gave it",
+ "history": "current-only",
+ "history_from": "2026-11-02",
+ "record_to": "2026-11-02",
+ "checked_on": "2026-11-02",
+ "record_note": "Publisher: Consiglio regionale del Friuli Venezia Giulia, LEXVIEW (banca dati delle leggi regionali).",
+ "in_force_trailer": "In-force",
+ "citation": {
+  "file": "([^/]+)/art-0*([0-9]+)\\.md",
+  "cites": "[Aa]rt(icolo|\\.) ?{n}([^0-9]|$)"
+ }
+}
